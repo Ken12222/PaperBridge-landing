@@ -34,7 +34,7 @@ export default function Hero() {
             systems you already use.
           </p>
           <div className="hero__actions">
-            <WaitlistLink>Join the waitlist</WaitlistLink>
+            <WaitlistLink>Join Community</WaitlistLink>
             {/* <a className="textlink" href="#how">How it works</a>
             <a className="textlink" href="#faq">FAQs</a> */}
           </div>

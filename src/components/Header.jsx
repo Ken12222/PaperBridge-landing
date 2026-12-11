@@ -29,7 +29,7 @@ export default function Header() {
           <a key={item.href} href={item.href}>{item.label}</a>
         ))}
       </nav>
-      <WaitlistLink className="btn btn--small">Join waitlist</WaitlistLink>
+      <WaitlistLink className="btn btn--small">Join Community</WaitlistLink>
     </header>
   );
 }
